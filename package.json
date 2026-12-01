@@ -40,7 +40,7 @@
     "date-fns": "^2.30.0",
     "esbuild": "^0.28.1",
     "focus-visible": "^5.2.1",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.0.1",
     "markdown-it": "^14.3.3",
     "mime": "^2.6.0",
     "node-sass": "^7.0.3",
