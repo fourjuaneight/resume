@@ -72,8 +72,8 @@ importers:
         specifier: ^1.5.4
         version: 1.5.4(supports-color@8.1.1)
       terser:
-        specifier: ^4.8.1
-        version: 4.8.1
+        specifier: ^4.8.2
+        version: 4.8.2
     devDependencies:
       cross-env:
         specifier: ^7.0.3
@@ -5256,8 +5256,8 @@ packages:
     resolution: {integrity: sha512-7dPUZQGy/+m3/wjVz3ZW5dobSoD/02NxJpoXUX0WIyjfVS3l0c+b/+9phIDFA7FHzkYtwtMFgeGZ/Y8jVTeqQQ==}
     engines: {node: '>=4'}
 
-  terser@4.8.1:
-    resolution: {integrity: sha512-4GnLC0x667eJG0ewJTa6z/yXrbLGv80D9Ru6HIpCQmO+Q4PfEtBFi0ObSckqwL6VyQv/7ENJieXHo2ANmdQwgw==}
+  terser@4.8.2:
+    resolution: {integrity: sha512-NkZpvrU8jdSI9KDqpiVyXT+pa2/SLDKnQ1/G2/2ukjT1sFfNvOAc8Nm0ftQUrvBs0miGLVIA9lW00f9Ld5IDFA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -11632,7 +11632,7 @@ snapshots:
     dependencies:
       execa: 0.7.0
 
-  terser@4.8.1:
+  terser@4.8.2:
     dependencies:
       acorn: 8.15.0
       commander: 2.20.3
